@@ -7,7 +7,7 @@
   "source": "Wikimedia Commons",
   "width": 945,
   "height": 629,
-  "used": false
+  "used": true
  },
  "05.jpg": {
   "title": "Dipping bollak-hoe in doenjang and cho-gochujang mixture.jpg",
@@ -17,6 +17,6 @@
   "source": "Wikimedia Commons",
   "width": 945,
   "height": 629,
-  "used": false
+  "used": true
  }
 }
