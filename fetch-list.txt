@@ -1,4 +1,0 @@
-incoming/alab-pcie-card-raw.jpg https://upload.wikimedia.org/wikipedia/commons/d/d7/Intel_Xeon_Phi_5100.jpg
-incoming/alab-sanjose-raw.jpg https://upload.wikimedia.org/wikipedia/commons/4/49/California_downtown_San_Jose_street_scene.JPG
-incoming/alab-wafer-raw.jpg https://upload.wikimedia.org/wikipedia/commons/b/b9/Micro-chips_wafer_%2825079%29.jpg
-incoming/alab-optical-raw.jpg https://upload.wikimedia.org/wikipedia/commons/9/9e/X2_vs_SFP%2B_optical_transceiver.jpg
