@@ -1,10 +1,10 @@
-Johnson & Johnson headquarters New Brunswick
-Johnson & Johnson building
-hip replacement implant
-contact lenses
-intravenous infusion bag hospital
-laboratory pipette biology research
-cardiac catheterization lab
-operating room surgery
-Raritan New Jersey
-pharmaceutical tablets pills
+Broadcom headquarters
+Broadcom Inc building
+VMware headquarters Palo Alto
+Google TPU
+silicon wafer
+data center server racks
+network switch data center
+fiber optic transceiver
+semiconductor chip package
+Broadcom chip
