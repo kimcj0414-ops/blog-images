@@ -1,4 +1,0 @@
-usk/photos/avgo-tpu.png https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/TPU_v4.png/1920px-TPU_v4.png
-usk/photos/avgo-wafer.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg/1920px-5C2A5953R_-_49913961083_%E2%80%93_Silicon_Wafer_20200519.jpg
-usk/photos/avgo-racks.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Datacenter_Server_Racks_%2822370909788%29.jpg/1920px-Datacenter_Server_Racks_%2822370909788%29.jpg
-usk/photos/avgo-cables.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Rear_of_rack_at_NERSC_data_center_-_closeup.jpg/1920px-Rear_of_rack_at_NERSC_data_center_-_closeup.jpg
