@@ -1,6 +1,0 @@
-usk/src/xom/joliet.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/ExxonMobil_refinery_near_Joliet%2C_Illinios.jpg/1920px-ExxonMobil_refinery_near_Joliet%2C_Illinios.jpg
-usk/src/xom/station.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/An_ExxonMobil_gas_station_in_Hiawassee%2C_Georgia.jpg/1920px-An_ExxonMobil_gas_station_in_Hiawassee%2C_Georgia.jpg
-usk/src/xom/guyana1.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/USS_Normandy_sails_Stabroek_Block_off_coast_of_Guyana_%288943050%29.jpg/1920px-USS_Normandy_sails_Stabroek_Block_off_coast_of_Guyana_%288943050%29.jpg
-usk/src/xom/guyana2.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/USS_Normandy_sails_Starbroek_Block_off_coast_of_Guyana_%288943051%29.jpg/1920px-USS_Normandy_sails_Starbroek_Block_off_coast_of_Guyana_%288943051%29.jpg
-usk/src/xom/goldenpass.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Golden_Pass_LNG%2C_Sabine_Pass.jpg/1920px-Golden_Pass_LNG%2C_Sabine_Pass.jpg
-usk/src/xom/tanker.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Crude_Oil_Tanker_in_Port_Arthur%2C_Texas.jpg/1920px-Crude_Oil_Tanker_in_Port_Arthur%2C_Texas.jpg
