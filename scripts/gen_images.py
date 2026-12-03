@@ -3,6 +3,8 @@
 Reads gen-list.jsonl: one JSON object per line
   {"path": "sat/2026-12-01-slug-scene.jpg", "prompt": "...", "size": "1536x1024"}
   optional "ref": "sat/....jpg" = make the new picture FROM that picture (same characters/faces; images/edits)
+  optional "ref_crops": [[x1,y1,x2,y2], ...] = only send these boxes (one per character) as a character sheet,
+           so the new picture keeps the faces but gets a completely new layout
 Writes each picture as a JPG at that path, then empties the list (failed lines stay for the next run).
 """
 import base64, io, json, os, sys, urllib.request, urllib.error
@@ -76,7 +78,21 @@ def main():
             if job.get("ref"):
                 if not os.path.exists(job["ref"]):
                     print("reference not there yet, keep for later:", job["ref"]); left.append(line); continue
-                raw = edit(job["prompt"], job.get("size", "1536x1024"), job.get("quality", "medium"), job["ref"])
+                ref = job["ref"]
+                if job.get("ref_crops"):
+                    # build a "character sheet": the listed boxes cut from the reference, side by side on white,
+                    # so the model copies the FACES but not the old picture's layout
+                    src = Image.open(ref).convert("RGB")
+                    tiles = [src.crop(tuple(b)) for b in job["ref_crops"]]
+                    h = max(t.height for t in tiles)
+                    tiles = [t.resize((int(t.width * h / t.height), h)) for t in tiles]
+                    sheet = Image.new("RGB", (sum(t.width for t in tiles) + 20 * (len(tiles) + 1), h + 40), (255, 255, 255))
+                    x = 20
+                    for t in tiles:
+                        sheet.paste(t, (x, 20)); x += t.width + 20
+                    ref = "/tmp/ref-sheet.jpg"
+                    sheet.save(ref, "JPEG", quality=92)
+                raw = edit(job["prompt"], job.get("size", "1536x1024"), job.get("quality", "medium"), ref)
             else:
                 raw = make(job["prompt"], job.get("size", "1536x1024"), job.get("quality", "medium"))
             img = Image.open(io.BytesIO(raw)).convert("RGB")
