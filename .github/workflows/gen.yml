@@ -1,0 +1,31 @@
+name: Make illustrations (OpenAI)
+on:
+  push:
+    paths: ["gen-list.jsonl"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: gen-images
+  cancel-in-progress: false
+jobs:
+  gen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Make the listed pictures
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: python scripts/gen_images.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Make illustrations" || echo "nothing to commit"
+          git pull --rebase || true
+          git push
