@@ -1,4 +1,0 @@
-usk/photos/googl-campus.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Google_Campus,_Mountain_View,_CA.jpg?width=1920
-usk/photos/googl-eemshaven-dc.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Google_data_center_and_wind_turbines_in_Eemshaven.jpg?width=1920
-usk/photos/googl-waymo.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Jaguar_I-Pace_(Waymo)_on_Westwood_Boulevard_(2024).jpg?width=1920
-usk/photos/googl-youtube-hq.jpg https://commons.wikimedia.org/wiki/Special:FilePath/YouTube_HQ_1.JPG?width=1920
