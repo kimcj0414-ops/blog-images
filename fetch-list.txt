@@ -1,0 +1,3 @@
+usk/photos/rklb-electron-museum.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/RocketLab_Electron_California_Science_Center.jpg/1920px-RocketLab_Electron_California_Science_Center.jpg
+usk/photos/rklb-lc1-aerial.jpg https://upload.wikimedia.org/wikipedia/commons/0/01/Rocket_Lab_Launch_Complex_1_survey_image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original
+usk/photos/rklb-iridium-phone.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/HWW_Marines_Iridium_Phone_Familiarization_%288066084%29.jpg/1920px-HWW_Marines_Iridium_Phone_Familiarization_%288066084%29.jpg
