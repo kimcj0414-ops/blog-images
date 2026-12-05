@@ -1,7 +1,8 @@
-data center structured cabling
-fiber optic cable tray data center
-electrician installing conduit commercial building
-structural steel erection crane building
-diesel generator enclosure
-electrician wiring house construction
-Schuff Steel
+network cabling server room filetype:bitmap
+patch panel cables filetype:bitmap
+electrician conduit filetype:bitmap
+ironworkers steel beam construction filetype:bitmap
+steel erection crane filetype:bitmap
+standby generator enclosure filetype:bitmap
+house electrical wiring framing filetype:bitmap
+data center construction filetype:bitmap
