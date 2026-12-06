@@ -7,7 +7,7 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 793,
-  "used": false
+  "used": true
  },
  "07.jpg": {
   "title": "Convenience Store LunchBox 06 (32770411173).jpg",
@@ -17,6 +17,6 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 786,
-  "used": false
+  "used": true
  }
 }
