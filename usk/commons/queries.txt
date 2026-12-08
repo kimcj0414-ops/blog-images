@@ -1,7 +1,8 @@
-Electron rocket Wallops filetype:bitmap
-Rocket Lab Electron launch filetype:bitmap
-Launch Complex 1 Mahia filetype:bitmap
-Iridium NEXT satellite filetype:bitmap
-Iridium satellite phone filetype:bitmap
-Rutherford engine filetype:bitmap
-Rocket Lab Long Beach filetype:bitmap
+Procter & Gamble headquarters Cincinnati filetype:bitmap
+Procter Gamble Ivorydale filetype:bitmap
+Procter & Gamble plant filetype:bitmap
+laundry detergent supermarket shelf filetype:bitmap
+disposable diaper filetype:bitmap
+safety razor cartridge filetype:bitmap
+toothpaste tube filetype:bitmap
+paper towel roll filetype:bitmap
