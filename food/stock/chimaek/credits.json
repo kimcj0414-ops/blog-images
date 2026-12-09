@@ -7,7 +7,7 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 853,
-  "used": false
+  "used": true
  },
  "01.jpg": {
   "title": "Korean fried chicken 5.jpg",
@@ -37,7 +37,7 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 719,
-  "used": false
+  "used": true
  },
  "07.jpg": {
   "title": "Korean fried chicken in Korea.jpg",
@@ -47,6 +47,6 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 800,
-  "used": false
+  "used": true
  }
 }
