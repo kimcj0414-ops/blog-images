@@ -1,0 +1,4 @@
+usk/photos/lly-hq.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Eli_Lilly_Corporate_Center%2C_Indianapolis%2C_Indiana%2C_USA.jpg/1920px-Eli_Lilly_Corporate_Center%2C_Indianapolis%2C_Indiana%2C_USA.jpg
+usk/photos/lly-1919.png https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Eli_Lilly_and_Company_Headquarters_ca1919_b1007511_003_tif_zs25x9459.png/1920px-Eli_Lilly_and_Company_Headquarters_ca1919_b1007511_003_tif_zs25x9459.png
+usk/photos/lly-1876.jpg https://upload.wikimedia.org/wikipedia/commons/8/85/Eli_Lilly_on_Pearl_Street%2C_Indianpolis%2C_1876.jpg
+usk/photos/lly-kwikpen.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Lilly_mounjaro_KwikPen_Tirzepatid_5_mg_per_dose_rate-9442.jpg/1920px-Lilly_mounjaro_KwikPen_Tirzepatid_5_mg_per_dose_rate-9442.jpg
