@@ -1,0 +1,3 @@
+usk/photos/jpm-branch.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Chase_Bank%2C_Montrose_Boulevard%2C_Houston.jpg/1920px-Chase_Bank%2C_Montrose_Boulevard%2C_Houston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+usk/photos/jpm-270park.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/270_Park_Avenue_2025_002.jpg/1920px-270_Park_Avenue_2025_002.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
+usk/photos/jpm-morgan-1902.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/J._P._Morgan_in_1902_%28cropped_3x4%29.jpg/1920px-J._P._Morgan_in_1902_%28cropped_3x4%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail
