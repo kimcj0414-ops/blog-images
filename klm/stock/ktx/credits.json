@@ -17,7 +17,7 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 854,
-  "used": false
+  "used": true
  },
  "06.jpg": {
   "title": "KTX high speed rail.jpg",
@@ -27,6 +27,6 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 849,
-  "used": false
+  "used": true
  }
 }
