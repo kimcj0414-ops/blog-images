@@ -17,7 +17,7 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 960,
-  "used": false
+  "used": true
  },
  "05.jpg": {
   "title": "Doenjang-jjigae.jpg",
@@ -27,7 +27,7 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 854,
-  "used": false
+  "used": true
  },
  "06.jpg": {
   "title": "Doenjang-jjigae 3.jpg",
@@ -47,6 +47,6 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 853,
-  "used": false
+  "used": true
  }
 }
