@@ -1,11 +1,12 @@
-Vertiv
-Liebert UPS
-Liebert air conditioning data center
-Emerson Network Power
-data center cooling CRAC unit
-data center hot aisle containment
-data center UPS battery room
-liquid cooling server rack
-data center chiller rooftop
-Westerville Ohio
-data center power distribution unit
+Liebert
+uninterruptible power supply datacenter
+computer room air conditioner
+Rechenzentrum Klimaanlage
+data center cooling tower
+dry cooler
+datacenter generator diesel
+liquid cooled supercomputer
+Perlmutter supercomputer
+NERSC cooling
+data hall servers aisle
+busbar trunking
