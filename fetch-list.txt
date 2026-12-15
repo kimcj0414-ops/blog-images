@@ -1,0 +1,3 @@
+usk/photos/pep-hq-purchase.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/PepsiCoHQPurchaseNY.jpg/1920px-PepsiCoHQPurchaseNY.jpg
+usk/photos/pep-plano.jpg https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/PepsiCo_HQ_Office.jpg/1920px-PepsiCo_HQ_Office.jpg
+usk/photos/pep-bradham.jpg https://commons.wikimedia.org/wiki/Special:FilePath/Bradham%E2%80%99s_Pharmacy.jpg?width=1600
