@@ -7,7 +7,7 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 960,
-  "used": false
+  "used": true
  },
  "02.jpg": {
   "title": "Tteok-bokki 1.jpg",
@@ -17,7 +17,7 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 960,
-  "used": false
+  "used": true
  },
  "05.jpg": {
   "title": "Tteokbokki making process step 5.jpg",
@@ -27,6 +27,6 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 960,
-  "used": false
+  "used": true
  }
 }
