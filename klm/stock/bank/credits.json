@@ -7,7 +7,7 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 1707,
-  "used": false
+  "used": true
  },
  "01.jpg": {
   "title": "Woori Bank Gupo Branch.JPG",
@@ -17,6 +17,6 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 774,
-  "used": false
+  "used": true
  }
 }
