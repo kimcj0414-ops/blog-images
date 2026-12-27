@@ -17,7 +17,7 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 852,
-  "used": false
+  "used": true
  },
  "05.jpg": {
   "title": "Samgyeopsal-gui.jpg",
@@ -27,7 +27,7 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 853,
-  "used": false
+  "used": true
  },
  "07.jpg": {
   "title": "Samgyeopsal table.jpg",
@@ -37,6 +37,6 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 853,
-  "used": false
+  "used": true
  }
 }
