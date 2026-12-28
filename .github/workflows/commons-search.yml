@@ -21,7 +21,14 @@ jobs:
                         'prop': 'imageinfo', 'iiprop': 'url|extmetadata|size|mime', 'iiurlwidth': '1600', 'format': 'json'}
               url = 'https://commons.wikimedia.org/w/api.php?' + urllib.parse.urlencode(params)
               req = urllib.request.Request(url, headers={'User-Agent': 'BlogImageSearch/1.0 (github.com/kimcj0414-ops/blog-images)'})
-              data = json.load(urllib.request.urlopen(req))
+              data = None
+              for wait in (0, 20, 60, 120):
+                  time.sleep(wait)
+                  try:
+                      data = json.load(urllib.request.urlopen(req, timeout=60)); break
+                  except Exception as e:
+                      print('retry', q, e)
+              if data is None: continue
               rows = []
               for p in (data.get('query', {}).get('pages', {}) or {}).values():
                   ii = (p.get('imageinfo') or [{}])[0]
@@ -32,7 +39,7 @@ jobs:
                                'license': g('LicenseShortName'), 'artist': g('Artist'),
                                'desc': g('ImageDescription'), 'page': ii.get('descriptionurl')})
               out[q] = rows
-              time.sleep(2)
+              time.sleep(5)
           json.dump(out, open('usk/commons/results.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
           PY
       - name: Commit
