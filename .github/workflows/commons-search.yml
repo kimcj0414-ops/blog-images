@@ -25,10 +25,12 @@ jobs:
               for wait in (0, 20, 60, 120):
                   time.sleep(wait)
                   try:
-                      data = json.load(urllib.request.urlopen(req, timeout=60)); break
+                      data = json.load(urllib.request.urlopen(req, timeout=60))
+                      if 'query' in data: break
+                      print('empty', q, json.dumps(data)[:300])
                   except Exception as e:
                       print('retry', q, e)
-              if data is None: continue
+              if data is None or 'query' not in data: continue
               rows = []
               for p in (data.get('query', {}).get('pages', {}) or {}).values():
                   ii = (p.get('imageinfo') or [{}])[0]
@@ -39,7 +41,7 @@ jobs:
                                'license': g('LicenseShortName'), 'artist': g('Artist'),
                                'desc': g('ImageDescription'), 'page': ii.get('descriptionurl')})
               out[q] = rows
-              time.sleep(5)
+              time.sleep(10)
           json.dump(out, open('usk/commons/results.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
           PY
       - name: Commit
