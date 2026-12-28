@@ -1,0 +1,42 @@
+{
+ "00.jpg": {
+  "title": "Korea.cuisine-Sundubu jjigae-03.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "artist": "by avlxyz",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 960,
+  "used": false
+ },
+ "01.jpg": {
+  "title": "Korean stew-Sundubu jjigae-05.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "artist": "by titanium22",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 851,
+  "used": false
+ },
+ "02.jpg": {
+  "title": "Korean stew-Sundubu jjigae-09.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "artist": "egg (Hong, Yun Seon)",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 857,
+  "used": false
+ },
+ "03.jpg": {
+  "title": "Korean stew-Sundubu jjigae-10.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "artist": "yoppy",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 853,
+  "used": false
+ }
+}

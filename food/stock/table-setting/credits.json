@@ -1,0 +1,22 @@
+{
+ "00.jpg": {
+  "title": "Cuchara y palitos coreanos.JPG",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "artist": "Aleposta",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 960,
+  "used": false
+ },
+ "01.jpg": {
+  "title": "Sujeo (spoon and chopsticks).jpg",
+  "license": "CC BY-SA 2.0 kr",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/kr/",
+  "artist": "국립국어원",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 853,
+  "used": false
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "00.jpg": {
+  "title": "Gam Ja Tang (Pork Bone Soup) .jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "ProjectManhattan",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 720,
+  "used": false
+ },
+ "01.jpg": {
+  "title": "Gamja-tang 2.jpg",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "artist": "행복한 초록개구리",
+  "source": "Wikimedia Commons",
+  "width": 471,
+  "height": 353,
+  "used": false
+ },
+ "02.jpg": {
+  "title": "Gamja-tang 5.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "artist": "travel oriented",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 854,
+  "used": false
+ },
+ "03.jpg": {
+  "title": "Gamja-tang 9.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "artist": "bryan...",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 960,
+  "used": false
+ }
+}

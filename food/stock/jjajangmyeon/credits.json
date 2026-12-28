@@ -1,0 +1,42 @@
+{
+ "00.jpg": {
+  "title": "Jajang Noodle.jpg",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0/",
+  "artist": "Shene81",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 853,
+  "used": false
+ },
+ "01.jpg": {
+  "title": "Jajangmyeon - Kogi Korean cuisine, Brighton 2024-03-12.jpg",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "Andy Li",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 960,
+  "used": false
+ },
+ "02.jpg": {
+  "title": "Jajangmyeon 0.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "사랑",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 960,
+  "used": false
+ },
+ "03.jpg": {
+  "title": "Jajangmyeon by stu spivack.jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "artist": "stu_spivack",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 960,
+  "used": false
+ }
+}

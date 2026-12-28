@@ -1,0 +1,32 @@
+{
+ "00.jpg": {
+  "title": "Korean beer, soju and makgeolli.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "artist": "Sgroey",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 731,
+  "used": false
+ },
+ "01.jpg": {
+  "title": "Soju 2.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "artist": "Kārlis Dambrāns",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 853,
+  "used": false
+ },
+ "02.jpg": {
+  "title": "Soju assortiment in fridge door.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "artist": "Aaaatu",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 853,
+  "used": false
+ }
+}

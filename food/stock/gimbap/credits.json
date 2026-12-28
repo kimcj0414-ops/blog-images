@@ -1,0 +1,32 @@
+{
+ "00.jpg": {
+  "title": "2015년 3월 8일 당근이 많이 들어간 김밥.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "artist": "최광모",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 853,
+  "used": false
+ },
+ "01.jpg": {
+  "title": "Gimbap.jpg",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "ProjectManhattan",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 720,
+  "used": false
+ },
+ "02.jpg": {
+  "title": "Gimbap 02.jpg",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "최광모",
+  "source": "Wikimedia Commons",
+  "width": 853,
+  "height": 1280,
+  "used": false
+ }
+}

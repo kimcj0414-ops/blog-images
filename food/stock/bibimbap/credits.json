@@ -1,0 +1,42 @@
+{
+ "00.jpg": {
+  "title": "Beef Bibimbap - SAERO 2025-11-06.jpg",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "Andy Li",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 964,
+  "used": false
+ },
+ "01.jpg": {
+  "title": "Bibimbap (8111593238).jpg",
+  "license": "CC BY-SA 2.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+  "artist": "Korea.net / Korean Culture and Information Service (Jeon Han)",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 1053,
+  "used": false
+ },
+ "02.jpg": {
+  "title": "Bibimbap 6.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "artist": "Chloe Lim",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 853,
+  "used": false
+ },
+ "03.jpg": {
+  "title": "Brighton Bibimbap (mushroom) - Time For Kimchi 2023-12-15.jpg",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "Andy Li",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 960,
+  "used": false
+ }
+}

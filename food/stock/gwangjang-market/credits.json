@@ -1,0 +1,42 @@
+{
+ "00.jpg": {
+  "title": "Gwangjang Market, Seoul 01.jpg",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "Bgag",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 853,
+  "used": false
+ },
+ "01.jpg": {
+  "title": "Korean pancakes and pan-fried foods at Gwangjang Market.jpg",
+  "license": "Public domain",
+  "license_url": "",
+  "artist": "Pfc. Bo Park, 2ID PAO, US Army",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 850,
+  "used": false
+ },
+ "02.jpg": {
+  "title": "Bindaetteok a0.jpg",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "artist": "CYAN",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 720,
+  "used": false
+ },
+ "03.jpg": {
+  "title": "Bindaetteok ingredients.jpg",
+  "license": "KOGL Type 1",
+  "license_url": "",
+  "artist": "Korean Culture and Information Service",
+  "source": "Wikimedia Commons",
+  "width": 700,
+  "height": 427,
+  "used": false
+ }
+}
