@@ -38,5 +38,35 @@
   "width": 1280,
   "height": 853,
   "used": true
+ },
+ "01.jpg": {
+  "title": "Korean Barbecue, Beef.jpg",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "Jo Hanshin",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 960,
+  "used": false
+ },
+ "02.jpg": {
+  "title": "Korean Barbecue, Pork.jpg",
+  "license": "CC0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "artist": "Jo Hanshin",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 960,
+  "used": false
+ },
+ "04.jpg": {
+  "title": "Korean barbecue-Grill and banchan.jpg",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0/",
+  "artist": "suksim",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 857,
+  "used": false
  }
 }

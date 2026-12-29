@@ -18,5 +18,15 @@
   "width": 1280,
   "height": 774,
   "used": true
+ },
+ "02.jpg": {
+  "title": "Flagship Branch of Hana Bank.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Hana Financial Group",
+  "source": "Wikimedia Commons",
+  "width": 1280,
+  "height": 960,
+  "used": false
  }
 }
