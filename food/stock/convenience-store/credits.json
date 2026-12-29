@@ -18,5 +18,15 @@
   "width": 1280,
   "height": 786,
   "used": true
+ },
+ "00.jpg": {
+  "title": "Samgak kimbap.jpg",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "artist": "Teemeah",
+  "source": "Wikimedia Commons",
+  "width": 960,
+  "height": 1280,
+  "used": false
  }
 }
