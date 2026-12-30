@@ -7,7 +7,7 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 853,
-  "used": false
+  "used": true
  },
  "01.jpg": {
   "title": "Jajangmyeon - Kogi Korean cuisine, Brighton 2024-03-12.jpg",
@@ -27,7 +27,7 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 960,
-  "used": false
+  "used": true
  },
  "03.jpg": {
   "title": "Jajangmyeon by stu spivack.jpg",
@@ -37,6 +37,6 @@
   "source": "Wikimedia Commons",
   "width": 1280,
   "height": 960,
-  "used": false
+  "used": true
  }
 }
